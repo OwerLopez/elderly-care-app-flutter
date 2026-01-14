@@ -1,0 +1,200 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+Variant: release
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :cloud_firestore:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :firebase_auth:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :firebase_core:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :flutter_local_notifications:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :flutter_tts:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :geolocator_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :path_provider_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :pedometer:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :permission_handler_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :shared_preferences_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :speech_to_text:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :sqflite_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+> Task :url_launcher_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\User\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:C7:24:86:B6:A2:27:CD:60:AC:94:03:53:37:B2:F0
+SHA1: ED:75:60:5B:83:80:FB:25:7D:8E:FB:5F:DA:F1:41:1C:F6:8B:40:0B
+SHA-256: FA:E2:06:C5:B2:AE:7B:E5:6F:C6:82:D9:2E:ED:6A:52:C5:7E:E3:71:89:7F:CB:BA:40:FC:C5:2C:2D:06:F7:8F
+Valid until: lunes, 13 de setiembre de 2055
+----------
+
+[Incubating] Problems report is available at: file:///C:/Users/User/.gemini/antigravity/scratch/elderly_care_app/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1s
+18 actionable tasks: 14 executed, 4 up-to-date

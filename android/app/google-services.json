@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "808980596138",
+    "project_id": "elderlycareapp-3b778",
+    "storage_bucket": "elderlycareapp-3b778.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808980596138:android:32d22a843483f9d33497d3",
+        "android_client_info": {
+          "package_name": "com.unsa.elderlycare.elderly_care_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808980596138-22ht4ajbdcrkdabicmiogjjbqmcd942o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXVDoRDpEo4d7COqHZ7DE8_b3tnwGvHzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808980596138-22ht4ajbdcrkdabicmiogjjbqmcd942o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
